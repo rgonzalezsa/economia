@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-hidden="true">
+  <!-- Doble anillo dorado legible a 24-28px -->
+  <circle cx="24" cy="24" r="21.2" fill="none" stroke="#c9a45a" stroke-width="2.4"/>
+  <circle cx="24" cy="24" r="14.2" fill="none" stroke="#c9a45a" stroke-width="1.5"/>
+  <!-- Cuatro marcas rítmicas en el anillo -->
+  <g fill="#c9a45a">
+    <circle cx="24" cy="6.2" r="1.2"/>
+    <circle cx="41.8" cy="24" r="1.2"/>
+    <circle cx="24" cy="41.8" r="1.2"/>
+    <circle cx="6.2" cy="24" r="1.2"/>
+  </g>
+  <!-- Duela curva inferior sobre la que reposa el racimo de lado -->
+  <path d="M 13.5 31 Q 24 27.2 34.5 31" fill="none" stroke="#c9a45a" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Tallos y racimo inclinado posado de lado -->
+  <path d="M 29.5 18 L 26.2 20.5" fill="none" stroke="#c9a45a" stroke-width="1.5" stroke-linecap="round"/>
+  <g fill="#c9a45a">
+    <circle cx="18" cy="26" r="2.2"/>
+    <circle cx="22.2" cy="25.5" r="2.3"/>
+    <circle cx="26.4" cy="25" r="2.3"/>
+    <circle cx="20.4" cy="22" r="2.2"/>
+    <circle cx="24.5" cy="21.2" r="2.2"/>
+    <circle cx="29.8" cy="22.8" r="1.9"/>
+  </g>
+</svg>

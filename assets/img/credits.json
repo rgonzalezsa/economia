@@ -1,0 +1,234 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f132914900-1280.jpg",
+   "files": [
+    "photo-f132914900-500.jpg",
+    "photo-f132914900-960.jpg",
+    "photo-f132914900-1280.jpg"
+   ],
+   "id": "f132914900",
+   "alt": "Faith Vineyard (Lot 13 Vineyard) - Zinfandel - planted 1918",
+   "by": "Randy Caparoso",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Faith_Vineyard_(Lot_13_Vineyard)_-_Zinfandel_-_planted_1918.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f132914886-960.jpg",
+   "files": [
+    "photo-f132914886-500.jpg",
+    "photo-f132914886-960.jpg"
+   ],
+   "id": "f132914886",
+   "alt": "Bishofberger Vineyard -Carignan - planted 1936",
+   "by": "Randy Caparoso",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bishofberger_Vineyard_-Carignan_-_planted_1936.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f132914910-960.jpg",
+   "files": [
+    "photo-f132914910-500.jpg",
+    "photo-f132914910-960.jpg"
+   ],
+   "id": "f132914910",
+   "alt": "HGM Vineyard - Zinfandel - planted 1968",
+   "by": "Randy Caparoso",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:HGM_Vineyard_-_Zinfandel_-_planted_1968.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f101767376-500.jpg",
+   "files": [
+    "photo-f101767376-500.jpg"
+   ],
+   "id": "f101767376",
+   "alt": "Vineyard in the Valley of Elah",
+   "by": "Davidbena",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vineyard_in_the_Valley_of_Elah.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f86632895-960.jpg",
+   "files": [
+    "photo-f86632895-500.jpg",
+    "photo-f86632895-960.jpg"
+   ],
+   "id": "f86632895",
+   "alt": "Wine Cellar Showing Barrels",
+   "by": "State Government Photographer",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_Cellar_Showing_Barrels(GN11869).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f40723208-960.jpg",
+   "files": [
+    "photo-f40723208-500.jpg",
+    "photo-f40723208-960.jpg"
+   ],
+   "id": "f40723208",
+   "alt": "Wine barrels (193865206)",
+   "by": "Guttorm Flatabø from Sogndal, Norway",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_barrels_(193865206).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f25673606.jpg",
+   "files": [
+    "photo-f25673606-500.jpg",
+    "photo-f25673606-960.jpg",
+    "photo-f25673606.jpg"
+   ],
+   "id": "f25673606",
+   "alt": "Wine barrels in old cellars on boards",
+   "by": "davitydave",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_barrels_in_old_cellars_on_boards.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f6439023.jpg",
+   "files": [
+    "photo-f6439023-500.jpg",
+    "photo-f6439023-960.jpg",
+    "photo-f6439023.jpg"
+   ],
+   "id": "f6439023",
+   "alt": "Large oak fermentation tanks",
+   "by": "David",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Large_oak_fermentation_tanks.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f6518345-960.jpg",
+   "files": [
+    "photo-f6518345-500.jpg",
+    "photo-f6518345-960.jpg"
+   ],
+   "id": "f6518345",
+   "alt": "FermentationVessels",
+   "by": "Jongleur100",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:FermentationVessels.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f10705983-960.jpg",
+   "files": [
+    "photo-f10705983-500.jpg",
+    "photo-f10705983-960.jpg"
+   ],
+   "id": "f10705983",
+   "alt": "Feeding crushed red wine grapes into the fermenter",
+   "by": "Mark Smith",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Feeding_crushed_red_wine_grapes_into_the_fermenter.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f12455149-500.jpg",
+   "files": [
+    "photo-f12455149-500.jpg"
+   ],
+   "id": "f12455149",
+   "alt": "Kelowna Wine grapes growing in the Okanagan",
+   "by": "Kelowna09",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kelowna_Wine_grapes_growing_in_the_Okanagan.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f70142949.jpg",
+   "files": [
+    "photo-f70142949-500.jpg",
+    "photo-f70142949-960.jpg",
+    "photo-f70142949.jpg"
+   ],
+   "id": "f70142949",
+   "alt": "Bottle and glass of red wine",
+   "by": "congerdesign",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bottle_and_glass_of_red_wine.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f25757130.jpg",
+   "files": [
+    "photo-f25757130-500.jpg",
+    "photo-f25757130-960.jpg",
+    "photo-f25757130.jpg"
+   ],
+   "id": "f25757130",
+   "alt": "Wine being poured into a glass",
+   "by": "Fabio Ingrosso",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_being_poured_into_a_glass.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f6758039-960.jpg",
+   "files": [
+    "photo-f6758039-500.jpg",
+    "photo-f6758039-960.jpg"
+   ],
+   "id": "f6758039",
+   "alt": "Wine Tasting set up",
+   "by": "Randy OHC",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_Tasting_set_up.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f12303172-1280.jpg",
+   "files": [
+    "photo-f12303172-500.jpg",
+    "photo-f12303172-960.jpg",
+    "photo-f12303172-1280.jpg"
+   ],
+   "id": "f12303172",
+   "alt": "Viñedos Bodega Viña Sastre - Hermanos Sastre Ribera del Duero4",
+   "by": "Pravdaverita",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1edos_Bodega_Vi%C3%B1a_Sastre_-_Hermanos_Sastre_Ribera_del_Duero4.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f151804390.jpg",
+   "files": [
+    "photo-f151804390-500.jpg",
+    "photo-f151804390-960.jpg",
+    "photo-f151804390.jpg"
+   ],
+   "id": "f151804390",
+   "alt": "Wine and cheese",
+   "by": "Adityaoberai",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_and_cheese.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
