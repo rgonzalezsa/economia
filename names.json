@@ -1,0 +1,14 @@
+{
+  "brand": "Bodega Valdefranco",
+  "searched": true,
+  "queries": [
+    {
+      "query": "\"Valdefranco\" vino OR bodega",
+      "result": "No active winery or wine brand found; only Camino de Valdefranco in León (water bottling plant) and unrelated Valdeflor/Valdemar names."
+    },
+    {
+      "query": "valdefranco.es OR valdefranco.com",
+      "result": "No active domain associated with any winery or organization."
+    }
+  ]
+}
